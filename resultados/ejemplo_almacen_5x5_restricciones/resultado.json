@@ -1,0 +1,202 @@
+{
+  "mejor_aptitud": 0.5951993459526165,
+  "mejores_pesos": {
+    "altura_tope": 0.600917,
+    "altura_base": -0.38651,
+    "huecos_creados": -0.683196,
+    "soporte": 0.692523,
+    "contacto_lateral": 0.386165,
+    "pesado_sobre_ligero": -0.372656,
+    "momento_peso": 0.991238,
+    "dist_esquina": 0.83965,
+    "aumento_altura": 0.429689
+  },
+  "parametros": {
+    "algoritmo": "Algoritmo genético",
+    "generaciones": 30,
+    "limites": [
+      -1.0,
+      1.0
+    ],
+    "semilla": 0,
+    "poblacion": 40,
+    "elitismo": 2,
+    "prob_cruce": 0.9,
+    "seleccion": "torneo",
+    "cruce": "blx",
+    "mutacion": "gaussiana",
+    "mutacion_prob": 0.2,
+    "mutacion_sigma": 0.3,
+    "mutacion_sigma_final": 0.05
+  },
+  "duracion_s": 36.07,
+  "generaciones_ejecutadas": 30,
+  "cancelado": false,
+  "escenario": {
+    "ancho": 5,
+    "profundidad": 5,
+    "alto": 5,
+    "modo": "almacen",
+    "orden": "aleatorio",
+    "rotaciones": "horizontal",
+    "soporte_minimo": 0.75,
+    "prohibir_pesado_sobre_ligero": true,
+    "respetar_fragiles": true,
+    "terminar_al_fallar": false,
+    "max_piezas_tetris": 1000,
+    "semilla": 42,
+    "pedido": [
+      {
+        "tipo": "Cubo 1x1x1",
+        "cantidad": 8,
+        "peso": 2.0,
+        "fragil": false,
+        "mantener_vertical": false
+      },
+      {
+        "tipo": "Caja 2x1x1",
+        "cantidad": 8,
+        "peso": 4.0,
+        "fragil": false,
+        "mantener_vertical": false
+      },
+      {
+        "tipo": "Caja 3x1x1",
+        "cantidad": 2,
+        "peso": 6.0,
+        "fragil": false,
+        "mantener_vertical": false
+      },
+      {
+        "tipo": "Caja 2x2x1",
+        "cantidad": 6,
+        "peso": 8.0,
+        "fragil": false,
+        "mantener_vertical": false
+      },
+      {
+        "tipo": "Caja 3x2x1",
+        "cantidad": 2,
+        "peso": 10.0,
+        "fragil": false,
+        "mantener_vertical": false
+      },
+      {
+        "tipo": "Caja 2x2x2",
+        "cantidad": 3,
+        "peso": 15.0,
+        "fragil": false,
+        "mantener_vertical": false
+      },
+      {
+        "tipo": "Pieza L",
+        "cantidad": 2,
+        "peso": 5.0,
+        "fragil": false,
+        "mantener_vertical": false
+      },
+      {
+        "tipo": "Pieza T",
+        "cantidad": 2,
+        "peso": 5.0,
+        "fragil": false,
+        "mantener_vertical": false
+      },
+      {
+        "tipo": "Pieza S",
+        "cantidad": 0,
+        "peso": 5.0,
+        "fragil": false,
+        "mantener_vertical": false
+      },
+      {
+        "tipo": "Esquina 3D",
+        "cantidad": 3,
+        "peso": 3.0,
+        "fragil": true,
+        "mantener_vertical": false
+      }
+    ]
+  },
+  "aptitud": {
+    "semillas": [
+      1000,
+      1001,
+      1002,
+      1003,
+      1004,
+      1005,
+      1006,
+      1007
+    ],
+    "coeficientes": {
+      "huecos": 0.5,
+      "pesado": 0.3,
+      "altura_cg": 0.2
+    }
+  },
+  "semillas_prueba": [
+    5000,
+    5001,
+    5002,
+    5003,
+    5004,
+    5005,
+    5006,
+    5007,
+    5008,
+    5009,
+    5010,
+    5011,
+    5012,
+    5013,
+    5014,
+    5015,
+    5016,
+    5017,
+    5018,
+    5019
+  ],
+  "comparacion_prueba": {
+    "GA (mejor individuo)": {
+      "utilizacion": 0.6484000000000001,
+      "huecos_rel": 0.018,
+      "pesado_rel": 0.0,
+      "altura_cg_rel": 0.4209801442478317,
+      "colocadas": 28.8,
+      "rechazadas": 7.2,
+      "pesado_sobre_ligero": 0.0,
+      "aptitud": 0.5552039711504337
+    },
+    "Heurística por defecto": {
+      "utilizacion": 0.5888,
+      "huecos_rel": 0.011200000000000002,
+      "pesado_rel": 0.0,
+      "altura_cg_rel": 0.33624471826879815,
+      "colocadas": 27.4,
+      "rechazadas": 8.6,
+      "pesado_sobre_ligero": 0.0,
+      "aptitud": 0.5159510563462403
+    },
+    "Más abajo-fondo-izquierda": {
+      "utilizacion": 0.5756000000000001,
+      "huecos_rel": 0.0188,
+      "pesado_rel": 0.0,
+      "altura_cg_rel": 0.32377217848308615,
+      "colocadas": 27.15,
+      "rechazadas": 8.85,
+      "pesado_sobre_ligero": 0.0,
+      "aptitud": 0.5014455643033829
+    },
+    "Aleatoria": {
+      "utilizacion": 0.4444000000000001,
+      "huecos_rel": 0.014400000000000001,
+      "pesado_rel": 0.0,
+      "altura_cg_rel": 0.312361056311371,
+      "colocadas": 23.35,
+      "rechazadas": 12.65,
+      "pesado_sobre_ligero": 0.0,
+      "aptitud": 0.3747277887377259
+    }
+  }
+}

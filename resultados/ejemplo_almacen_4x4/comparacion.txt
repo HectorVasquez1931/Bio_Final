@@ -1,0 +1,6 @@
+Política                      Aptitud  Utiliz.  Huecos  Pes/lig   CG z  Rech.
+-----------------------------------------------------------------------------
+GA (mejor individuo)           0.6969    92.4%    5.1%     10.2   0.48    3.8
+Heurística por defecto         0.6922    94.0%    3.3%     13.1   0.49    3.6
+Más abajo-fondo-izquierda      0.6277    90.5%    6.7%     13.8   0.49    4.5
+Aleatoria                      0.2926    62.2%   29.2%      6.2   0.52    9.5

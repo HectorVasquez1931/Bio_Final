@@ -1,0 +1,86 @@
+{
+  "ancho": 5,
+  "profundidad": 5,
+  "alto": 8,
+  "modo": "tetris",
+  "orden": "aleatorio",
+  "rotaciones": "todas",
+  "soporte_minimo": 0.5,
+  "prohibir_pesado_sobre_ligero": false,
+  "respetar_fragiles": true,
+  "terminar_al_fallar": false,
+  "max_piezas_tetris": 1000,
+  "semilla": 42,
+  "pedido": [
+    {
+      "tipo": "Cubo 1x1x1",
+      "cantidad": 8,
+      "peso": 2.0,
+      "fragil": false,
+      "mantener_vertical": false
+    },
+    {
+      "tipo": "Caja 2x1x1",
+      "cantidad": 8,
+      "peso": 4.0,
+      "fragil": false,
+      "mantener_vertical": false
+    },
+    {
+      "tipo": "Caja 3x1x1",
+      "cantidad": 2,
+      "peso": 6.0,
+      "fragil": false,
+      "mantener_vertical": false
+    },
+    {
+      "tipo": "Caja 2x2x1",
+      "cantidad": 6,
+      "peso": 8.0,
+      "fragil": false,
+      "mantener_vertical": false
+    },
+    {
+      "tipo": "Caja 3x2x1",
+      "cantidad": 2,
+      "peso": 10.0,
+      "fragil": false,
+      "mantener_vertical": false
+    },
+    {
+      "tipo": "Caja 2x2x2",
+      "cantidad": 3,
+      "peso": 15.0,
+      "fragil": false,
+      "mantener_vertical": false
+    },
+    {
+      "tipo": "Pieza L",
+      "cantidad": 2,
+      "peso": 5.0,
+      "fragil": false,
+      "mantener_vertical": false
+    },
+    {
+      "tipo": "Pieza T",
+      "cantidad": 2,
+      "peso": 5.0,
+      "fragil": false,
+      "mantener_vertical": false
+    },
+    {
+      "tipo": "Pieza S",
+      "cantidad": 1,
+      "peso": 5.0,
+      "fragil": false,
+      "mantener_vertical": false
+    },
+    {
+      "tipo": "Esquina 3D",
+      "cantidad": 1,
+      "peso": 3.0,
+      "fragil": true,
+      "mantener_vertical": false
+    }
+  ]
+}
